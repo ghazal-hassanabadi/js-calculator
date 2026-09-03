@@ -61,13 +61,3 @@ function clearAll() {
 
 }
 
-
-/*
-let total = 0;
-
-function addToTotal(x){
-
-    total += x 
-    console.log(total)
-
-}*/
