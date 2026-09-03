@@ -28,6 +28,7 @@ function calculate () {
     let result ;
 
     if (operator === "+") {
+        
         result = num1 + num2 ;
     }
 
@@ -44,8 +45,17 @@ function calculate () {
 
 
       if (operator === "/") {
-        result = num1 / num2 ;
+
+         if (num2=== 0) {
+            result = "error"
+        }
+
+        else {
+            result = num1 / num2 ;
+        }
+        
     }
+       
 
 
      screen.value = result;
