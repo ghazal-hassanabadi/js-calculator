@@ -34,17 +34,17 @@ function calculate () {
 
 
 
-    if (operator === "-") {
+    else if (operator === "-") {
         result = num1 - num2 ;
     }
 
 
-      if (operator === "*") {
+      else if (operator === "*") {
         result = num1 * num2 ;
     }
 
 
-      if (operator === "/") {
+      else if (operator === "/") {
 
          if (num2=== 0) {
             result = "error"
@@ -53,6 +53,13 @@ function calculate () {
         else {
             result = num1 / num2 ;
         }
+
+       }
+
+       else {
+        result = "no operator selected"
+       }
+
         
     }
        
