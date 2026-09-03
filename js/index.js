@@ -22,47 +22,45 @@ function pressOperator(op) {
 }
 
 
+
+
+
+
+function getResult(num1, num2, operator) {
+
+  if (operator === "+") {
+    return num1 + num2;
+
+  }
+   else if (operator === "-") {
+    return num1 - num2;
+  }
+   else if (operator === "*") {
+    return num1 * num2;
+  } 
+  else if (operator === "/") {
+
+    if (num2 === 0) {
+      return "Error: Division by zero";
+    }
+     else {
+      return num1 / num2;
+    }
+  }
+   else {
+    return "Error: No operator selected";
+  }
+}
+
+
+
+
+
 function calculate () {
     let num1 = Number(firstNumber) ;
     let num2 = Number(currentInput)
-    let result ;
+    let result = getResult(num1, num2 , operator) ;
 
-    if (operator === "+") {
-        
-        result = num1 + num2 ;
-    }
-
-
-
-    else if (operator === "-") {
-        result = num1 - num2 ;
-    }
-
-
-      else if (operator === "*") {
-        result = num1 * num2 ;
-    }
-
-
-      else if (operator === "/") {
-
-         if (num2=== 0) {
-            result = "error"
-        }
-
-        else {
-            result = num1 / num2 ;
-        }
-
-       }
-
-       else {
-        result = "no operator selected"
-       }
-
-        
-    }
-       
 
 
      screen.value = result;
