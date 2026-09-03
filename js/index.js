@@ -2,11 +2,13 @@ let currentInput ="";
 let firstNumber = "";
 let operator = "";
 
+const screen = document.getElementById("screen");
+
 function pressNumber(num) {
     
     currentInput += num
     
-    document.getElementById("screen").value = firstNumber + operator + currentInput;
+    screen.value = firstNumber + operator + currentInput ;
 }
 
 
@@ -15,8 +17,8 @@ function pressOperator(op) {
     firstNumber = currentInput
     operator = op;
     currentInput = "";
-    console.log("firstNumber:", firstNumber, "operator:", operator);
-    document.getElementById("screen").value = firstNumber + operator;
+    
+    screen.value = firstNumber + operator;
 }
 
 
@@ -46,7 +48,7 @@ function calculate () {
     }
 
 
-     document.getElementById("screen").value = result;
+     screen.value = result;
 
 
 }
@@ -57,7 +59,7 @@ function clearAll() {
     currentInput = "";
     firstNumber = "";
     operator = "";
-    document.getElementById("screen").value = "";
+    screen.value = "";
 
 }
 
