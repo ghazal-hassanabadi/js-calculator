@@ -1,55 +1,76 @@
+:root {
+    --body-bg: #222;
+    --calculator-bg: #333;
+    --button-bg: #555;
+    --button-hover: #777;
+    --text-color: white;
+
+    --radius: 12px;
+    --button-radius: 8px;
+    --gap: 10px;
+}
+
+
+
+
 body {
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #222;
+    background-color: var(--body-bg);
     margin: 0;
 }
 
 
+
+
 section {
-    background-color: #333;
+    background-color: var(--calculator-bg);
     padding: 20px;
-    border-radius: 12px;
+    border-radius: var(--radius);
     width: 320px;
     max-width: 90%;
-    
-    
 }
 
-.buttons{
-    
+
+
+
+.buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    gap: var(--gap);
 }
+
+
 
 
 #screen {
     width: 100%;
     height: 50px;
-    font-size: 20px;
+    font-size: 24px;
     text-align: left;
     padding: 0 10px;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--button-radius);
     margin-bottom: 10px;
     box-sizing: border-box;
-    margin-left: 2px;
 }
+
+
 
 
 button {
     height: 60px;
     font-size: 20px;
     border: none;
-    border-radius: 8px;
-    background-color: #555;
-    color: white;
+    border-radius: var(--button-radius);
+    background-color: var(--button-bg);
+    color: var(--text-color);
     cursor: pointer;
 }
 
+
 button:hover {
-  background-color: #777;
+    background-color: var(--button-hover);
 }
